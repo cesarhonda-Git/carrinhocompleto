@@ -80,11 +80,12 @@ double ultrassonico_ler(void)
     }
     else t = d - s;
 
-    //printk("Tempo de ida e volta: %u\n", t);
+    
 
     dist = t*0.002834; // Distancia em cm
-    k_msleep(1000);
-    //printk("Distancia em cm: %f\n", dist);
+
+    printk("Dist: %f\n", dist);
+
     return dist;
    
  
